@@ -1,7 +1,7 @@
 name: probe
 on:
   push:
-    branches: [ "probe4577-*" ]
+    branches: [ "probe2-w1" ]
 permissions: write-all
 jobs:
   p:
